@@ -4,7 +4,7 @@
 ###                          간편한 기능으로 헬스장을 관리해 보세요!
 
 # 👊 기능
-1. 프로그램 상세
+1. [프로그램 상세](https://github.com/oss-miniproject/miniproject/wiki/프로그램-상세)
 2. [기능 구현](https://github.com/oss-miniproject/miniproject/wiki/기능-구현)
 
 # 👊 협업
