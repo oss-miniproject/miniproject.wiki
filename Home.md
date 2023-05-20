@@ -9,7 +9,7 @@
 
 # 👊 협업
 1. [개발일지](https://github.com/oss-miniproject/miniproject/wiki/개발일지)
-2. [프로그램 구현]()
+2. [프로그램 구현](https://github.com/oss-miniproject/miniproject/wiki/프로그램-구현)
 
 # 👊 기대 효과
 
