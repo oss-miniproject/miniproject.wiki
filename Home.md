@@ -5,7 +5,7 @@
 
 # 👊 기능
 1. [상세 설명](https://github.com/oss-miniproject/miniproject/wiki/프로그램-상세)
-2. [기능](https://github.com/oss-miniproject/miniproject/wiki/기능-구현)
+2. [기능](https://github.com/oss-miniproject/miniproject/wiki/기능)
 
 # 👊 협업
 1. [개발일지](https://github.com/oss-miniproject/miniproject/wiki/개발일지)
