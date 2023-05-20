@@ -1,7 +1,9 @@
 #                               Welcome to GMP Page!
 ###                          간편한 기능으로 헬스장을 관리해 보세요!
 
-![image](https://github.com/seongju1015/testver/assets/122343583/221a98c0-b791-4114-9839-f9601ef1a1c0)
+
+![](https://cdn.pixabay.com/photo/2018/10/09/16/04/sport-3735288_1280.png)
+
 
 # 👊 기능
 1. [상세 설명](https://github.com/oss-miniproject/miniproject/wiki/상세-설명)
