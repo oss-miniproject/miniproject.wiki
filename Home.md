@@ -4,8 +4,8 @@
 ![image](https://github.com/seongju1015/testver/assets/122343583/221a98c0-b791-4114-9839-f9601ef1a1c0)
 
 # 👊 기능
-1. [프로그램 상세](https://github.com/oss-miniproject/miniproject/wiki/프로그램-상세)
-2. [기능 구현](https://github.com/oss-miniproject/miniproject/wiki/기능-구현)
+1. [상세 설명](https://github.com/oss-miniproject/miniproject/wiki/프로그램-상세)
+2. [기능](https://github.com/oss-miniproject/miniproject/wiki/기능-구현)
 
 # 👊 협업
 1. [개발일지](https://github.com/oss-miniproject/miniproject/wiki/개발일지)
